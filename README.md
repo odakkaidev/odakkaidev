@@ -107,15 +107,17 @@ I want to explore new technologies, share my work, and turn my ideas into soluti
 
 ## 📊 GitHub Statistics
 
+
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=odakkaidev&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=odakkaidev&layout=compact&theme=github_dark&hide_border=true)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=odakkaidev&theme=github-compact&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=odakkaidev&theme=github-compact&hide_border=true)
 
 </div>
+
 
 ---
 
