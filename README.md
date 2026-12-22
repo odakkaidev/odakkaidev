@@ -1,71 +1,107 @@
-# Odakkaidev
+ <div align="center">
 
+# Rian Augusto
+### Desenvolvedor de Software | Software Developer
 
-<div align="center">
+**Transformando ideias em código, um projeto de cada vez.**  
+*Turning ideas into code, one project at a time.*
 
-# 👋 Hey, I'm Rian!
-
-### Full-Stack Developer | Software Developer | Tech Enthusiast
-
-Building ideas into reality through code.
-
-[![GitHub](https://img.shields.io/badge/GitHub-odakkaidev-181717?style=for-the-badge&logo=github)](https://github.com/odakkaidev)
+[![GitHub](https://img.shields.io/badge/GitHub-odakkaidev-181717?style=flat-square&logo=github)](https://github.com/odakkaidev)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 Sobre mim | About Me
 
-I'm a developer passionate about technology, software development, and creating innovative solutions.
+🇧🇷 **Português**
 
-I enjoy exploring different technologies, developing personal projects, automating tasks, and experimenting with new ideas.
+Olá! Sou Rian, desenvolvedor apaixonado por tecnologia, programação e criação de soluções. Gosto de explorar diferentes áreas do desenvolvimento de software, experimentar novas tecnologias e transformar ideias em projetos funcionais.
 
-- 💻 Interested in Full-Stack Development and Software Engineering.
-- 🤖 Exploring Artificial Intelligence and automation.
-- 🎮 Developing projects for games and gaming communities.
-- 🛠️ Always experimenting with new technologies and ideas.
-- 📚 Constantly learning and improving my skills.
+Tenho interesse em desenvolvimento Full Stack, inteligência artificial, automação, desenvolvimento de jogos e criação de ferramentas personalizadas.
 
----
+Acredito que cada projeto é uma oportunidade de aprender algo novo, enfrentar desafios e evoluir como desenvolvedor.
 
-## 🧰 Technologies & Tools
+🇺🇸 **English**
 
-<div align="center">
+Hello! I'm Rian, a developer passionate about technology, programming, and building solutions. I enjoy exploring different areas of software development, experimenting with new technologies, and turning ideas into functional projects.
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+My interests include Full Stack Development, Artificial Intelligence, automation, game development, and building custom tools.
 
-### Frameworks & Technologies
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
-
-</div>
+I believe every project is an opportunity to learn something new, overcome challenges, and grow as a developer.
 
 ---
 
-## 🌟 Featured Projects
+## 🛠️ Tecnologias e Ferramentas | Technologies & Tools
 
-| Project | Description |
-|---|---|
-| **Nexarya AI** | An AI assistant focused on flexibility, local execution, and intelligent interactions. |
-| **FenixBot** | A Discord bot designed to manage communities, moderation, tickets, and server integrations. |
-| **FiveM Resources** | Custom scripts and resources for FiveM servers. |
-| **Roblox Projects** | Game development, systems, mechanics, and experiments using Roblox Studio. |
+Tecnologias que utilizo, estudo e exploro em meus projetos.
+
+*Technologies I use, study, and explore in my projects.*
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+
+**Frameworks & Libraries**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-000000?style=flat-square&logo=roblox&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+
+---
+
+## 🚀 Projetos e interesses | Projects & Interests
+
+🇧🇷 **Português**
+
+Gosto de trabalhar em projetos variados, desde aplicações e ferramentas até experiências interativas.
+
+- **Nexarya AI** — Projeto de assistente de inteligência artificial com foco em flexibilidade e execução local.
+- **Discord Bots** — Bots, automações e integrações para comunidades.
+- **FiveM Development** — Scripts e recursos personalizados para servidores FiveM.
+- **Roblox Development** — Sistemas, mecânicas e experiências utilizando Roblox Studio.
+- **Game Development** — Experimentação com desenvolvimento de jogos e Unreal Engine.
+
+🇺🇸 **English**
+
+I enjoy working on a variety of projects, from applications and tools to interactive experiences.
+
+- **Nexarya AI** — An AI assistant project focused on flexibility and local execution.
+- **Discord Bots** — Bots, automations, and integrations for online communities.
+- **FiveM Development** — Custom scripts and resources for FiveM servers.
+- **Roblox Development** — Systems, mechanics, and experiences built with Roblox Studio.
+- **Game Development** — Exploring game development and Unreal Engine.
+
+---
+
+## 🎯 Objetivos | Goals
+
+🇧🇷 **Português**
+
+Meu objetivo é continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em programação e arquitetura de software, além de desenvolver projetos cada vez mais completos.
+
+Quero explorar novas tecnologias, compartilhar meus projetos e transformar minhas ideias em soluções que possam ser utilizadas por outras pessoas.
+
+🇺🇸 **English**
+
+My goal is to keep growing as a developer, deepening my knowledge of programming and software architecture while building increasingly complete projects.
+
+I want to explore new technologies, share my work, and turn my ideas into solutions that other people can use.
 
 ---
 
@@ -73,38 +109,27 @@ I enjoy exploring different technologies, developing personal projects, automati
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=odakkaidev&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=odakkaidev&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=odakkaidev&layout=compact&theme=github_dark&hide_border=true"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=odakkaidev&layout=compact&theme=github_dark&hide_border=true)
 
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=odakkaidev&theme=github-compact&hide_border=true)](https://github.com/odakkaidev)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=odakkaidev&theme=github-compact&hide_border=true)
 
 </div>
 
 ---
 
-## 📫 Contact
+## 📫 Contato | Contact
+
+🇧🇷 Sempre aberto a trocar experiências, conversar sobre tecnologia, colaborar em projetos e conhecer novas ideias.
+
+🇺🇸 Always open to sharing knowledge, discussing technology, collaborating on projects, and exploring new ideas.
 
 <div align="center">
-
-Feel free to explore my repositories or reach out!
 
 [![GitHub](https://img.shields.io/badge/GitHub-odakkaidev-181717?style=for-the-badge&logo=github)](https://github.com/odakkaidev)
 
-</div>
-
----
-
-<div align="center">
-
-*"Code. Create. Experiment. Repeat."*
+**"Criar. Aprender. Evoluir."**  
+*"Build. Learn. Evolve."*
 
 </div>
